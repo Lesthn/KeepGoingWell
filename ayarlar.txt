@@ -1,0 +1,32 @@
+# KeepGoingWell Ayarlar ve Kısayollar / Settings & Shortcuts
+# Not / Note: Dil, Ses, Rastgele Sıra ve Başlangıç ayarlarını sağ alttaki
+# sistem tepsisi simgesinden de kolayca değiştirebilirsiniz.
+# You can also change Language, Audio, Shuffle and Auto-Start directly
+# from the system tray icon!
+#
+# Dil / Language: TR (Türkçe) veya/or EN (English)
+# Açık-Kapalı / On-Off: EVET / HAYIR  veya/or  YES / NO
+
+# --- GENEL AYARLAR / GENERAL SETTINGS ---
+DIL = TR
+VIDEO_KLASORU = videos
+GENISLIK_YUZDESI = 40
+SES_ACIK = EVET
+RASTGELE_SIRA = HAYIR
+SON_VIDEODAN_DEVAM = HAYIR
+OTOMATIK_KAPANMA_SANIYE = 0
+WINDOWS_ILE_BASLAT = EVET
+
+# --- KISAYOL AYARLARI / SHORTCUTS ---
+# Tuş örnekleri / Key examples:
+#   PAGE_UP, PAGE_DOWN, HOME, END, INSERT, DELETE
+#   F1 - F12 (örn/ex: F8, F9), A - Z, 0 - 9
+#   SPACE, TAB, ESC, ENTER, UP, DOWN, LEFT, RIGHT
+#   CTRL, ALT, SHIFT (veya/or LCTRL, RCTRL, LALT, RALT, LSHIFT, RSHIFT)
+#
+# Çoklu tuş için + kullanın / Use + for combos (örn/ex: CTRL + F + 3).
+# Devre dışı bırakmak için YOK veya NONE yazın.
+
+AC_KISAYOLU = PAGE_UP + PAGE_DOWN
+SONRAKI_VIDEO = PAGE_UP
+ONCEKI_VIDEO = YOK
